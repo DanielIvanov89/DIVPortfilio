@@ -37,7 +37,7 @@ export default function Hero() {
           <div className="w-56 h-56 md:w-64 md:h-64 relative shrink-0 rounded-2xl overflow-hidden border border-white/10 shadow-lg">
             <Image 
               src="/profile.jpg" 
-              alt="Danny Ivanov - Profile" 
+              alt="Daniel Ivanov - Profile" 
               fill
               className="object-cover grayscale hover:grayscale-0 transition duration-500 transform -scale-x-100"
             />
@@ -46,7 +46,7 @@ export default function Hero() {
           {/* Текст и Биография */}
           <div className="flex flex-col gap-6 text-neutral-300 font-light text-sm md:text-base leading-relaxed">
             <h2 className="text-2xl md:text-3xl text-white font-light">
-              Hi, I'm <span className="font-medium">Danny Ivanov</span>
+              Hi, I'm <span className="font-medium">Daniel Ivanov</span>
             </h2>
             
             <p>

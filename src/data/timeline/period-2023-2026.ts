@@ -7,7 +7,7 @@ export const period2023to2026 = {
       name: 'Acronis',
       type: 'Corporate environment (Cybersecurity)',
       image: '/projects/acronis.jpg', 
-      description: "AI Filmmaker.\n\nUse generative AI tools in professional post-production, with my own workflows in DaVinci Resolve Studio that combine live footage with AI-generated visuals."
+      description: "Video Editor (November 2022 - July 2026).\n\nProduced educational and marketing videos for a global cybersecurity company, including editing and motion graphics, in line with its brand and security standards."
     },
     {
       name: 'Power Couples (Един за друг) — Seasons 4-6',
@@ -25,13 +25,19 @@ export const period2023to2026 = {
       name: 'AI Filmmaking & Advanced Post-Production',
       type: 'AI & R&D',
       image: '/projects/ai-filmmaking.jpg', 
-      description: "AI Filmmaker & R&D Specialist.\n\nPioneered the integration of advanced generative AI tools into professional post-production workflows. Developed custom pipelines utilizing DaVinci Resolve Studio to seamlessly merge cinematic storytelling with cutting-edge AI-generated visual elements."
+      description: "AI Filmmaker.\n\nI use generative AI tools in professional post-production, with my own workflows in DaVinci Resolve Studio that combine live footage with AI-generated visuals."
     },
     {
       name: 'Investor Intelligence Hub',
       type: 'SaaS Platform',
       image: '/projects/investor-hub.jpg', 
       description: "Founder & Developer.\n\nDesigned and built the platform solo: stock, ETF, crypto and commodity tools, news, a market calendar, a screener and a trading journal. Live at investor-hub.net."
+    },
+    {
+      name: 'Sport Buddy',
+      type: 'iOS App',
+      image: '/projects/sport-buddy.png',
+      description: "Founder & iOS Developer.\n\nDesigning and building an iOS fitness app solo, with its own exercise library. Currently being prepared for release on the App Store."
     }
   ]
 };

@@ -53,6 +53,14 @@ export default function Contact() {
           <p>© {new Date().getFullYear()} DANIEL IVANOV</p>
           <div className="flex gap-6 mt-4 md:mt-0">
             <a 
+              href="https://www.linkedin.com/in/dan-ivanov/" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="hover:text-white transition-colors"
+            >
+              LinkedIn
+            </a>
+            <a 
               href="https://www.instagram.com/daniel_ivanov_89/" 
               target="_blank" 
               rel="noopener noreferrer" 
