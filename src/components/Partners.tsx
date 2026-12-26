@@ -9,7 +9,7 @@ const productionPartners = [
   { name: 'Dizzart Studio', logo: '/logos/dizzart.png' },
 ];
 
-// Клиенти и брандове (18 на брой)
+// Клиенти и брандове (17 на брой)
 const brands = [
   { name: 'Visa', logo: '/logos/visa.png' },
   { name: 'Maserati', logo: '/logos/maserati.png' },
@@ -27,7 +27,6 @@ const brands = [
   { name: 'Aya', logo: '/logos/aya.png' },
   { name: 'Betano', logo: '/logos/betano.png' },
   { name: 'Via Vinera', logo: '/logos/via-vinera.png' },
-  { name: 'Milano Group', logo: '/projects/milano-group.png'},
   { name: 'Kaolin', logo: '/logos/kaolin.png' },
 ];
 

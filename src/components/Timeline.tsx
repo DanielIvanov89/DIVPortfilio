@@ -43,7 +43,7 @@ export default function Timeline() {
           <div className="space-y-24">
             {typedTimelineData.map((item, index) => {
               const isEven = index % 2 === 0;
-              const label = item.period ? item.period : `Година ${item.year}`;
+              const label = item.period ? item.period : `Year ${item.year}`;
               
               return (
                 <div key={index} className={`relative flex flex-col md:flex-row items-center w-full ${isEven ? 'md:flex-row-reverse' : ''}`}>
@@ -88,7 +88,7 @@ export default function Timeline() {
             <div className="border-b border-neutral-800 p-6 md:p-8 flex justify-between items-center bg-[#0a0a0a] rounded-t-2xl shrink-0">
               <div>
                 <span className="text-xs font-mono text-neutral-500 tracking-widest uppercase block mb-1">
-                  {selectedMilestone.period ? selectedMilestone.period : `Година ${selectedMilestone.year}`}
+                  {selectedMilestone.period ? selectedMilestone.period : `Year ${selectedMilestone.year}`}
                 </span>
                 <h3 className="text-xl md:text-2xl font-light text-white">{selectedMilestone.title}</h3>
               </div>
@@ -112,7 +112,7 @@ export default function Timeline() {
               </p>
 
               <h4 className="text-xs font-mono uppercase tracking-widest text-neutral-500 pt-2">
-                Проекти и отговорности:
+                Projects and responsibilities:
               </h4>
               
               <div className="space-y-6">

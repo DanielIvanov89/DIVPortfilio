@@ -20,14 +20,14 @@ const projectsData: Project[] = [
   // 1. ПИЕДЕСТАЛЪТ (КАН)
   {
     id: 'chronicles-inconvenient-truth',
-    title: 'Chronicles of the inconvenient truth',
+    title: 'Chronicles of the Inconvenient Truth',
     category: 'Documentary',
     year: '2025', 
     image: '/projects/chronicles-cannes.jpg', 
     videoUrl: 'https://www.youtube.com/embed/c_hTVKI6xSU', 
-    description: 'Cannes Award-Winning Documentary Film.',
-    details: 'Мащабен документален проект, отличен с престижна награда на филмовия фестивал в Кан. Работата по филма включва изграждане на дълбока наративна структура (storytelling), прецизен кинематографичен монтаж и финална постпродукция, която да отговаря на най-високите стандарти на световното кино.',
-    specs: ['Documentary', 'Cannes Winner', 'Storytelling', 'Color Grading']
+    description: 'Best Documentary Feature, 2025 World Film Festival in Cannes.',
+    details: "Feature documentary by BST Film, seen by more than 42,000 cinema viewers. As Editing Director I shaped the narrative structure, edited the film and took it through final post-production.",
+    specs: ['Documentary', 'Award Winner', 'Storytelling', 'Color Grading']
   },
   
   // ОСТАНАЛИТЕ ПРОЕКТИ
@@ -40,40 +40,40 @@ const projectsData: Project[] = [
     image: 'https://img.youtube.com/vi/A5nKDfRA2Ok/maxresdefault.jpg', 
     videoUrl: 'https://www.youtube.com/embed/A5nKDfRA2Ok',
     description: 'Inspirational sports campaign for Betano Future Stars.',
-    details: 'Мотивиращ и високоенергиен спортен монтаж, който проследява пътя към величието, отдадеността в тренировките и изграждането на шампиони.',
+    details: "A motivating, high-energy sports edit about dedication in training and the road to becoming a champion.",
     specs: ['Commercial', 'Sports', 'Dynamic Editing', 'Sound Design']
   },
   {
     id: 'eko-racing-choy',
-    title: 'EKO Racing 100 - Мартин Чой',
+    title: 'EKO Racing 100 - Martin Choy',
     category: 'Commercial',
     year: '2026',
     image: 'https://img.youtube.com/vi/dZ7P_dB4Mfs/maxresdefault.jpg', 
     videoUrl: 'https://www.youtube.com/embed/dZ7P_dB4Mfs',
     description: 'Commercial featuring 34-time motorcycle champion Martin Choy.',
-    details: 'Динамична реклама, фокусирана върху максималната производителност, скоростта и спортния дух, съчетани с премиум брандинга на ЕКО.',
+    details: "A dynamic commercial focused on performance, speed and the spirit of racing, matched to the EKO brand.",
     specs: ['Commercial', 'Automotive', 'Dynamic Editing']
   },
   {
     id: 'eko-vezenkov-diesel',
-    title: 'EKO Diesel Double Filtered - Александър Везенков',
+    title: 'EKO Diesel Double Filtered - Alexander Vezenkov',
     category: 'Commercial',
     year: '2026',
     image: 'https://img.youtube.com/vi/NOudvuj75x8/maxresdefault.jpg', 
     videoUrl: 'https://www.youtube.com/embed/NOudvuj75x8',
     description: 'Commercial featuring Euroleague basketball star Alexander Vezenkov.',
-    details: 'Стилен и ефективен рекламен монтаж, обвързващ резултатите и високите цели в спорта с качеството на продуктите на ЕКО.',
+    details: "A sleek commercial edit that links ambition and results in sport with the quality of EKO products.",
     specs: ['Commercial', 'Sports', 'Color Grading']
   },
   {
     id: 'eko-vezenkov-guarantee',
-    title: 'Гаранция ЕКО - Александър Везенков',
+    title: 'EKO Guarantee - Alexander Vezenkov',
     category: 'Commercial',
     year: '2026',
     image: 'https://img.youtube.com/vi/oTiKyhi8FAI/maxresdefault.jpg', 
     videoUrl: 'https://www.youtube.com/embed/oTiKyhi8FAI',
     description: 'Brand guarantee commercial with Alexander Vezenkov.',
-    details: 'Изчистен рекламен клип с акцент върху доверието, честната игра и личното отношение, подкрепени от въздействаща цветова корекция.',
+    details: "A clean commercial about trust, fair play and personal care, supported by strong color grading.",
     specs: ['Commercial', 'Brand Identity', 'Color Grading']
   },
   {
@@ -84,7 +84,7 @@ const projectsData: Project[] = [
     image: 'https://img.youtube.com/vi/9QCBSewbHVQ/maxresdefault.jpg',
     videoUrl: 'https://www.youtube.com/embed/9QCBSewbHVQ',
     description: 'Theatrical Halloween promo campaign for 2026.',
-    details: 'Майсторски трейлър монтаж с натрупване на напрежение, резки кът-ове и въздействащ хорър саунд дизайн, специално създаден за големия екран.',
+    details: "A trailer built on rising tension, sharp cuts and horror sound design, made for the big screen.",
     specs: ['Trailer', 'Horror', 'Sound Design', 'Cinematic']
   },
   {
@@ -106,7 +106,7 @@ const projectsData: Project[] = [
     image: '/projects/aqua-viva.jpg', 
     videoUrl: 'https://player.vimeo.com/video/1211303592?h=0f0f1c1474',
     description: 'High-energy sports commercial with integrated AI visual effects.',
-    details: 'Динамичен комерсиален монтаж, съчетаващ класически спортни кадри с безпроблемно интегрирани AI-генерирани ефекти за подсилване на визуалното въздействие и енергията на бранда.',
+    details: "A dynamic commercial edit that blends live-action sports footage with AI-generated effects to boost the energy of the brand.",
     specs: ['Commercial', 'AI Integration', 'VFX', 'Dynamic Editing']
   },
   {
@@ -183,7 +183,7 @@ const projectsData: Project[] = [
     image: '/projects/mount-athos-impression.jpg', 
     videoUrl: 'https://player.vimeo.com/video/849693771',
     description: 'Atmospheric cinematic impression from Mount Athos.',
-    details: 'Въздействащ визуален разказ и атмосферен монтаж, улавящ духа, спокойствието и суровата красота на хотел Mount Athos Greece.',
+    details: "An atmospheric visual story that captures the spirit, calm and raw beauty of the Mount Athos hotel in Greece.",
     specs: ['Cinematic', 'Documentary Impression', 'Color Grading']
   },
   {
@@ -205,7 +205,7 @@ const projectsData: Project[] = [
     image: '/projects/onyx-building.jpg',
     videoUrl: 'https://www.youtube.com/embed/8an-COkIc1Q',
     description: 'Architectural and premium real estate promotional video.',
-    details: 'Елегантен видео монтаж и презентация на модерна архитектура и недвижими имоти. Подчертаване на екстериорните детайли, интериорните пространства и луксозната атмосфера с плавни преходи и стилна цветова корекция.',
+    details: "An elegant presentation of modern architecture and real estate. Smooth transitions and stylish color grading bring out the exterior details, the interiors and the luxury feel.",
     specs: ['Real Estate', 'Commercial', 'Color Grading']
   },
   {
@@ -292,8 +292,8 @@ const projectsData: Project[] = [
     year: '2024',
     image: '/projects/oxaa.jpg', 
     videoUrl: 'https://player.vimeo.com/video/1114772616',
-    description: 'Официален музикален видеоклип.',
-    details: 'Динамичен музикален монтаж, съобразен с бийта и енергията на трака. Цветови корекции и стилизиране, които подчертават ъндърграунд атмосферата.',
+    description: 'Official music video.',
+    details: "A dynamic music edit cut to the beat and energy of the track, with color grading and styling that bring out the underground mood.",
     specs: ['Music Video', 'Editing', 'Color Grading']
   },
   {
@@ -303,8 +303,8 @@ const projectsData: Project[] = [
     year: '2025',
     image: '/projects/krista.jpg', 
     videoUrl: 'https://www.youtube.com/embed/62BIG15T2GQ',
-    description: 'Музикален видеоклип.',
-    details: 'Артистичен и ритмичен монтаж, съобразен с ремикса на песента. Гладък ритъм и стилна цветова палитра.',
+    description: 'Music video.',
+    details: "An artistic, rhythmic edit cut to the remix, with a smooth flow and a stylish color palette.",
     specs: ['Music Video', 'VFX', 'Color Grading']
   },
   {
@@ -358,8 +358,8 @@ const projectsData: Project[] = [
     year: '2025',
     image: '/projects/gymstreet.jpg', 
     videoUrl: 'https://www.youtube.com/embed/2Y2Kk0R8yK8',
-    description: 'Визуално въздействаща реклама за метаверс платформата Gymstreet.io.',
-    details: 'Динамичен комерсиален монтаж, който съчетава реални лайфстайл и спортни кадри с 3D метаверс анимации, моушън графика и модерен саунд дизайн за представянето на иновативна виртуална среда.',
+    description: 'Commercial for the metaverse platform Gymstreet.io.',
+    details: "A dynamic commercial edit that combines real lifestyle and sports footage with 3D metaverse animation, motion graphics and modern sound design.",
     specs: ['Commercial', 'Metaverse', 'Motion Graphics', 'Sound Design']
   },
 ];
@@ -388,8 +388,8 @@ export default function Work() {
         {/* Хедър и Филтри */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-8">
           <div>
-            <span className="text-xs uppercase tracking-[0.3em] text-neutral-500">Selected Masterpieces</span>
-            <h2 className="text-3xl md:text-5xl font-extralight tracking-tight text-neutral-100 mt-3">The Showreel</h2>
+            <span className="text-xs uppercase tracking-[0.3em] text-neutral-500">Selected Work</span>
+            <h2 className="text-3xl md:text-5xl font-extralight tracking-tight text-neutral-100 mt-3">Featured Projects</h2>
           </div>
           
           <div className="flex flex-wrap gap-2 md:gap-4">
@@ -430,7 +430,7 @@ export default function Work() {
             <div className="absolute inset-0 z-20 bg-gradient-to-t from-black via-black/40 to-transparent flex flex-col justify-end p-6 md:p-10 pointer-events-none">
               <div className="flex items-center gap-4 mb-4">
                 <span className="text-xs font-mono uppercase tracking-widest text-[#D4AF37] border border-[#D4AF37]/30 bg-[#D4AF37]/10 px-4 py-1.5 rounded-full shadow-lg">
-                  Cannes Award Winner
+                  Best Documentary Feature, World Film Festival in Cannes
                 </span>
                 {/* ГОДИНАТА Е ПРЕМАХНАТА ОТ ТУК */}
               </div>

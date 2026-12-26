@@ -37,7 +37,7 @@ export default function Hero() {
           <div className="w-56 h-56 md:w-64 md:h-64 relative shrink-0 rounded-2xl overflow-hidden border border-white/10 shadow-lg">
             <Image 
               src="/profile.jpg" 
-              alt="Dany Ivanov - Profile" 
+              alt="Danny Ivanov - Profile" 
               fill
               className="object-cover grayscale hover:grayscale-0 transition duration-500 transform -scale-x-100"
             />
@@ -50,17 +50,17 @@ export default function Hero() {
             </h2>
             
             <p>
-              a video editor and post-production director with over 14 years of professional experience and a strong portfolio of high-end projects behind me.
+              I'm a video editor and editing director with over 15 years of professional experience in film, television, commercials and visual effects.
             </p>
             
             <p>
-              I work across commercials, social media content, documentary films, music videos, and corporate movies, always with a strong focus on storytelling, rhythm, and visual impact. One of the highlights of my career is serving as Post-Production Director on a documentary film that won the <strong className="text-white font-medium">Best Documentary Film award at the 2025 World Film Festival in Cannes</strong> — a project that reflects both creative vision and technical precision.
+              I work across commercials, social media content, documentary films, music videos, and corporate movies, always with a strong focus on storytelling, rhythm, and visual impact. One of the highlights of my career is being the Editing Director of Chronicles of the Inconvenient Truth, which won <strong className="text-white font-medium">Best Documentary Feature at the 2025 World Film Festival in Cannes</strong> and has been seen by more than 42,000 cinema viewers.
             </p>
 
             <div className="mt-2 flex flex-col gap-3 border-l-2 border-[#D4AF37] pl-4">
               <p className="text-white font-medium">I'm known for two things:</p>
               <p className="text-neutral-400">01. Hitting deadlines without compromise.</p>
-              <p className="text-neutral-400">02. Delivering on time, every time, high-end, premium-quality results that bring real value to brands and creators.</p>
+              <p className="text-neutral-400">02. High-quality results that bring real value to brands and creators.</p>
             </div>
           </div>
 
